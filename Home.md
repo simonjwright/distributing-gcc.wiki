@@ -1,4 +1,5 @@
 Welcome to the distributing-gcc wiki!
 
-* [Setting Path](SettingPath.md)
+* [Installing the package](InstallingThePackage)
+* [Setting the Path](SettingThePath)
 
