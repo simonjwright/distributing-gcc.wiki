@@ -12,7 +12,7 @@ For both shells, the change here affects future Terminal windows, so after appli
 
 Insert
 ```
-export PATH=/opt/gcc-13.1.0-aarch64/bin:$PATH
+export PATH=/opt/gcc-13.2.0-aarch64/bin:$PATH
 ```
 in your `~/.bash_profile_common`.
 
