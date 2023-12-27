@@ -1,3 +1,4 @@
 Welcome to the distributing-gcc wiki!
 
-* SettingPath
+* [Setting Path](SettingPath.md)
+
