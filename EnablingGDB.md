@@ -1,4 +1,4 @@
-GDB doesn't work (yet?) on Apple silicon.
+**GDB doesn't work (yet?) on computers with Apple silicon, even for programs built for Intel silicon (x86_64) running under Rosetta.**
 
 Apple's software development policies require tools like debuggers to be treated carefully. You can see why a tool which is capable of interacting with running programs would have to be treated with caution.
 
