@@ -1,9 +1,9 @@
 Welcome to the distributing-gcc wiki!
 
-* [Installing the package](InstallingThePackage.md)
-* [Moving the compiler](MovingTheCompiler.md)
-* [Setting the Path](SettingThePath.md)
-* [Include and Library paths](IncludeAndLibraryPaths.md)
-* [Enabling GDB](EnablingGDB.md)
+* [Installing the package](InstallingThePackage)
+* [Moving the compiler](MovingTheCompiler)
+* [Setting the Path](SettingThePath)
+* [Include and Library paths](IncludeAndLibraryPaths)
+* [Enabling GDB](EnablingGDB)
 
 
