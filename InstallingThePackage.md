@@ -2,7 +2,7 @@ The software is provided in a standard macOS package, which you'll find at the b
 
 ## Preparation ##
 
-One of _Xcode_ or the Command Line Tools is required.
+You **must** have either _Xcode_ or the Command Line Tools installed (the CLTs are a lot smaller). If you have version 15.0 installed, you need to update to at least version 15.1.
 
 _Xcode_ can be downloaded from the App Store.
 Install the Command Line Tools by `sudo xcode-select --install`.
@@ -12,6 +12,11 @@ If you suspect your copy of the Command Line Tools is old, you can delete it by
 sudo rm -rf /Library/Developer/CommandLineTools
 ```
 and re-install.
+
+You can find the version of the last installed CLTs by
+```
+softwareupdate --history | grep Command
+```
 
 ## Installing ##
 
