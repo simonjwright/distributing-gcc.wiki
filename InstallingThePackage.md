@@ -20,5 +20,13 @@ softwareupdate --history | grep Command
 
 ## Installing ##
 
-Download the binary `.pkg`. It's not signed, so **don't** double-click on it; instead, right-click on it and _Open_. Accept the warning. You will be guided through the installation.
+Download the binary `.pkg`. It's not signed, so you can't double-click on it yet; the download has "put it into quarantine" by adding the "extended attribute" `com.apple.quarantine". To take it out of quarantine,
+```
+$ cd ~/Downloads
+```
+and, for example,
+```
+$ xattr -c gcc-14.2.0-2-aarch64-apple-darwin21.pkg
+```
+**Now** you can double-click on it.
 
